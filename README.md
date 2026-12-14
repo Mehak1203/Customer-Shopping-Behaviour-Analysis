@@ -192,6 +192,4 @@ Open `Customer Behaviour.pbix` in Power BI Desktop. If the report prompts for a 
 - The SQL script defines the business questions and queries; add verified query outputs or numerical findings only after running the queries against the database.
 - The notebook currently uses a local MySQL connection. Each person running the project must configure their own database credentials and environment.
 
-## Author
 
-**Mehak**
